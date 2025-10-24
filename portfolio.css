@@ -1,0 +1,45 @@
+:root{
+  --primary:#0078d7;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{
+  font-family:Inter,system-ui,Segoe UI,Roboto,"Poppins",sans-serif;
+  margin:0;color:#111;background:#f4f6f8;line-height:1.5;
+}
+.container{max-width:1000px;margin:0 auto;padding:1rem;}
+.site-header{background:var(--primary);color:#fff;}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.6rem 1rem;}
+.logo{margin:0;font-size:1.2rem}
+.nav a{color:#fff;margin-left:1rem;text-decoration:none}
+.nav-toggle{display:none;background:transparent;border:none;color:#fff;font-size:1.2rem;cursor:pointer}
+.hero{padding:3rem 0;text-align:center;background:linear-gradient(90deg,#eaf5ff,#f8fbff)}
+.hero h2{margin:0;font-size:2rem}
+.hero p{color:var(--muted)}
+.btn{background:var(--primary);color:#fff;padding:0.6rem 1rem;border-radius:10px;text-decoration:none;border:none;cursor:pointer}
+.btn-outline{background:transparent;color:var(--primary);border:1px solid var(--primary)}
+.about,.projects,.skills,.contact{margin:2rem 0;padding:1.25rem;background:var(--card);border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.project-card{padding:1rem;border-radius:10px;background:#fff;box-shadow:0 6px 20px rgba(2,6,23,0.04)}
+.project-actions{margin-top:0.8rem;display:flex;gap:0.5rem}
+.skill-list{display:flex;gap:1rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.skill-list li{background:#eef4ff;padding:0.4rem 0.6rem;border-radius:999px;color:var(--primary)}
+.contact label{display:block;margin-bottom:0.6rem;font-weight:600}
+.contact input,.contact textarea{width:100%;padding:0.6rem;border:1px solid #e5e7eb;border-radius:8px;margin-top:0.3rem}
+.form-actions{margin-top:0.6rem}
+.form-status{margin-top:0.6rem;color:green}
+
+/* Footer */
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:900px){
+  .project-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .nav{display:none}
+  .nav-toggle{display:block}
+  .project-grid{grid-template-columns:1fr}
+}

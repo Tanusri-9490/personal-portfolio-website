@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{font-family:Poppins,system-ui,Arial;margin:0;background:#f6f8fb;color:#111}
+.container{max-width:900px;margin:0 auto;padding:1rem}
+.todo-header{background:#0f62fe;color:#fff;padding:1.2rem}
+.todo-header h1{margin:0}
+.todo-app{background:#fff;padding:1rem;border-radius:10px;margin-top:1rem;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+#taskForm{display:flex;gap:0.6rem}
+#taskForm input{flex:1;padding:0.6rem;border:1px solid #e6eef8;border-radius:8px}
+.btn{background:#0f62fe;color:#fff;padding:0.6rem 0.9rem;border-radius:8px;border:none;cursor:pointer}
+.btn-outline{background:transparent;border:1px solid #cfd8ea;color:#0f62fe}
+.filters{margin:1rem 0;display:flex;gap:0.5rem}
+.filter{background:#f1f5fb;padding:0.5rem 0.8rem;border-radius:8px;border:none;cursor:pointer}
+.filter.active{background:#0f62fe;color:#fff}
+.task-list{list-style:none;padding:0;margin:0}
+.task-item{display:flex;align-items:center;justify-content:space-between;padding:0.6rem;border-bottom:1px solid #f1f3f6}
+.task-left{display:flex;gap:0.6rem;align-items:center}
+.task-left input[type="checkbox"]{width:18px;height:18px}
+.task-title{font-size:1rem}
+.task-title.completed{text-decoration:line-through;color:#6b7280}
+.task-actions button{background:transparent;border:none;color:#0f62fe;cursor:pointer;margin-left:0.6rem}
+.todo-actions{margin-top:1rem;display:flex;gap:0.6rem;justify-content:flex-end}

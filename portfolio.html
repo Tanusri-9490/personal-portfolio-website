@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Tanusri</title>
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Tanusri</h1>
+      <nav class="nav" id="mainNav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Hi, I'm Tanusri</h2>
+        <p>Front-end Developer | JavaScript | APIs | Responsive Design</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About Me</h3>
+      <p>I build responsive, accessible web interfaces using HTML, CSS and JavaScript. I enjoy building interactive apps and learning new web technologies.</p>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h3>Projects</h3>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <h4>Interactive Quiz & Joke App</h4>
+          <p>Quiz app that fetches questions from an API and a random joke generator. Includes dark/light mode and responsive UI.</p>
+          <div class="project-actions">
+            <a class="btn" href="../task31/index.html" target="_blank">Open</a>
+            <a class="btn btn-outline" href="#contact">Ask about it</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>To-Do List App</h4>
+          <p>Simple to-do app with create/edit/delete, filters, and localStorage persistence.</p>
+          <div class="project-actions">
+            <a class="btn" href="../todo/todo.html" target="_blank">Open</a>
+            <a class="btn btn-outline" href="#contact">Ask about it</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Product Listing Demo</h4>
+          <p>Product grid with filtering, sorting, and search — good for ecommerce UIs and prototypes.</p>
+          <div class="project-actions">
+            <a class="btn" href="../products/products.html" target="_blank">Open</a>
+            <a class="btn btn-outline" href="#contact">Ask about it</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h3>Skills</h3>
+      <ul class="skill-list">
+        <li>HTML / CSS / Responsive Design</li>
+        <li>JavaScript (ES6+), DOM</li>
+        <li>API Integration & Fetch</li>
+        <li>LocalStorage, Accessibility</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <form id="contactForm">
+        <label>
+          Name
+          <input type="text" id="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" id="email" required />
+        </label>
+        <label>
+          Message
+          <textarea id="message" rows="5" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Send</button>
+        </div>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Tanusri — Built for Apex Planet Task 4</p>
+    </div>
+  </footer>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
